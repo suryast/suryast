@@ -48,6 +48,10 @@ I use Hermes-based agent workflows for implementation, research, and routine mai
 
 I also use agent-assisted tools to turn Git history and architecture decisions into engineering notes. I keep journal decisions and growth-review judgments human-owned. [Workflow write-up](https://setiyaputra.me/blog/compiling-a-brag-doc-engineering-growth-evidence-in-the-agentic-ide-era/).
 
+## 2026 GitHub Wrapped
+
+📦 [My 2026 GitHub Wrapped](https://git-wrapped.com/profiles/suryast)
+
 ## Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
