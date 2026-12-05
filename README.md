@@ -1,5 +1,9 @@
 # Hi, I'm Surya 👋🏼
 
+## 2026 GitHub Wrapped
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=suryast&theme=0)](https://git-wrapped.com/profiles/suryast)
+
 📍 **Sydney, Australia** | 🤖 **AI Engineer** | 🚀 **Indie Hacker**
 
 I'm a software developer in Sydney. I build agent tools and public-interest projects around government data, worker rights, and financial education.
@@ -47,10 +51,6 @@ I care about infrastructure security, systems that fail gracefully, and software
 I use Hermes-based agent workflows for implementation, research, and routine maintenance. Changes still need tests, security review, and verification against the deployed result.
 
 I also use agent-assisted tools to turn Git history and architecture decisions into engineering notes. I keep journal decisions and growth-review judgments human-owned. [Workflow write-up](https://setiyaputra.me/blog/compiling-a-brag-doc-engineering-growth-evidence-in-the-agentic-ide-era/).
-
-## 2026 GitHub Wrapped
-
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=suryast&theme=0)](https://git-wrapped.com/profiles/suryast)
 
 ## Latest blog posts
 
