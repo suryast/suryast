@@ -50,7 +50,7 @@ I also use agent-assisted tools to turn Git history and architecture decisions i
 
 ## 2026 GitHub Wrapped
 
-📦 [My 2026 GitHub Wrapped](https://git-wrapped.com/profiles/suryast)
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=suryast&theme=0)](https://git-wrapped.com/profiles/suryast)
 
 ## Latest blog posts
 
