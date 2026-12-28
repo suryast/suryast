@@ -6,7 +6,7 @@
 
 📍 **Sydney, Australia** | 🤖 **AI Engineer** | 🚀 **Indie Hacker**
 
-I'm a software developer in Sydney. I build agent tools and public-interest projects around government data, worker rights, and financial education.
+I'm a software developer in Sydney. Right now I'm working with coding agents, a blue team home lab, open data for Indonesia, and consumer tools across Australia and Southeast Asia.
 
 ## Professional work
 
@@ -16,29 +16,35 @@ Previously, I worked at an Indonesian enterprise SaaS company and on Australian 
 
 I care about infrastructure security, systems that fail gracefully, and software that stays maintainable after launch. More background is on my [about page](https://setiyaputra.me/about/).
 
-## Featured products
+## Current projects
 
+- 🛡️ [Blue team home lab](https://setiyaputra.me/blog/blue-team-home-lab-proxmox-wazuh/): An isolated Proxmox lab with Wazuh, a deliberately vulnerable web app, a Kali attacker and a Raspberry Pi sensor, built from spare computers.
+- 📹 [X3000 CCTV](https://github.com/suryast/x3000-cctv): An old Sony action camera turned into local home CCTV, with no cloud or internet needed. [Server](https://github.com/suryast/x3000-cctv-server) · [Write-up](https://setiyaputra.me/blog/hacking-sony-fdr-x3000-cctv/).
+- 🧩 [agent-dotenv](https://github.com/suryast/agent-dotenv): Write your agent rules, identity, and skills once, then build them for any coding agent. [Write-up](https://setiyaputra.me/blog/agent-dotenv-portable-agent-instructions/).
+- 🖍️ [artifact-annotate](https://github.com/suryast/artifact-annotate): A Claude Code plugin for answering any sentence in a Claude artifact and pasting the review back into the chat.
 - 🦺 [Safe Working Holiday Australia](https://safeworkingholidayaustralia.com): Independent safety and rights guides for Working Holiday Makers, covering scams, pay, visa threats, tax, super, and official help routes.
-- 🇮🇩 [Data Rakyat](https://datarakyat.id): An open API for Indonesian government data.
-- 🇮🇩 [nabung.id](https://nabung.id): Indonesian investing education in Bahasa Indonesia and English.
-- 🔗 [a2alist.ai](https://a2alist.ai): A directory of agents and services using A2A and x402 protocols.
+- 🇮🇩 [Data Rakyat](https://datarakyat.id): Open access to Indonesian government data through a Python SDK, MCP tools, and a REST API. [Source](https://github.com/suryast/indonesia-civic-stack) · [API reference](https://github.com/suryast/indonesia-gov-apis).
+- 🍽️ [HalalKah?](https://halalkah.id): Halal certification search across 9.5 million product records.
+- ⚖️ [LegalKah?](https://legalkah.id): An investment legality checker using OJK and BAPPEBTI data, with 5,000+ listings.
+- 🇮🇩 [nabung.id](https://nabung.id): Passive investing education for Indonesian readers.
+- 🔗 [a2alist.ai](https://a2alist.ai): A directory of A2A and x402 agents, services, and tools.
 
-## Open source
+## Open source tools
 
-- ⚙️ [agent-dotenv](https://github.com/suryast/agent-dotenv): Write agent rules, identity, and skills once, then build them for AGENTS.md, Claude Code, Cursor, and other coding agents.
-- 🇮🇩 [indonesia-civic-stack](https://github.com/suryast/indonesia-civic-stack): Python SDK, REST API, and MCP tools for Indonesian government data.
 - 🔍 [x402-check](https://github.com/suryast/x402-check): Validate x402 payment endpoints with a CLI, npm library, GitHub Action, or browser extension.
 - ♿ [a11y-mcp](https://github.com/suryast/a11y-mcp): An axe-core accessibility MCP server for agent-assisted coding workflows.
 - 🛠️ [free-ai-agent-skills](https://github.com/suryast/free-ai-agent-skills): Reusable SKILL.md files for Claude Code, Codex CLI, and ChatGPT.
 
-## Other projects
+## Previous projects
 
-- 📊 [TaskFolio](https://ai-job-exposure.setiyaputra.me): Task-level analysis of AI exposure in Australian occupations. [Source](https://github.com/suryast/task-folio).
-- Australian policy tools: 🧾 [Budget claims monitor](https://factual-au.setiyaputra.me), 🧮 [CGT calculator](https://australia-cgt-reform-calculator.setiyaputra.me), 🗺️ [federal-state Wardley map](https://budget-2026-wardley-map.setiyaputra.me/federal-state), and 🎯 [Budget scenario matrix](https://budget-2026-game-theory-matrix.setiyaputra.me/).
-- ☪️ [HalalKah?](https://halalkah.id) and ✅ [LegalKah?](https://legalkah.id): Indonesian halal certification and financial company legality checkers.
-- 🧬 [Agent Taxonomy](https://agent-taxonomist.dev/): A naming and classification experiment for AI agents.
-- 💀 [The AI Cemetery](https://theaicemetery.com): AI product case files covering shutdowns, acquisitions, and ongoing products.
-- 💎 [skillpacks.dev](https://skillpacks.dev): AI agent skill packs for security, memory, and planning.
+- 📊 [TaskFolio](https://ai-job-exposure.setiyaputra.me): Task-level AI exposure for 361 Australian occupations. [Source](https://github.com/suryast/task-folio).
+- 🧮 [Australia CGT Reform Calculator](https://australia-cgt-reform-calculator.setiyaputra.me): A scenario calculator and claim check for the capital gains tax reform debate. [Source](https://github.com/suryast/australia-cgt-reform).
+- 🧾 [Budget 2026 Claims Monitor](https://factual-au.setiyaputra.me): Primary-source checks of claims from the Budget 2026 debate. [Source](https://github.com/suryast/factual-au).
+- 🗺️ [Budget 2026 Wardley Map](https://budget-2026-wardley-map.setiyaputra.me/federal-state): An interactive map of the federal-state budget machinery. [Source](https://github.com/suryast/budget-2026-wardley-map).
+- 🎯 [Australia's Budget 2026 Matrix](https://budget-2026-game-theory-matrix.setiyaputra.me/): CGT and negative gearing outcomes across investor types and policy branches. [Source](https://github.com/suryast/budget-2026-matrix).
+- 🧬 [Agent Taxonomist](https://agent-taxonomist.dev): Classifies AI agents into biological-style species. [Source](https://github.com/suryast/agent-taxonomy).
+- ⚰️ [The AI Cemetery](https://theaicemetery.com): Post-mortems of shut down and absorbed AI products.
+- 📦 SkillPacks: A marketplace for AI agent skills with x402 payment gating.
 
 ## Published packages
 
@@ -55,11 +61,11 @@ I also use agent-assisted tools to turn Git history and architecture decisions i
 ## Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
-- [How Cron Prompts Evolved After Migrating from OpenClaw to Hermes](https://setiyaputra.me/blog/how-cron-prompts-evolved-from-openclaw-to-hermes/)
-- [From OpenClaw to Hermes: How I Retired an Agent Home Without Losing the Archive](https://setiyaputra.me/blog/openclaw-to-hermes-migration-lessons/)
-- [Compiling a Brag Doc: Engineering Growth Evidence in the Agentic IDE Era](https://setiyaputra.me/blog/compiling-a-brag-doc-engineering-growth-evidence-in-the-agentic-ide-era/)
-- [What Factual AU's Narrative Clusters Reveal About Budget 2026 Discourse](https://setiyaputra.me/blog/budget-2026-recurring-narratives-from-factual-au/)
-- [A Budget 2026 Matrix for Real Investor Decisions](https://setiyaputra.me/blog/budget-2026-claims-monitor-matrix/)
+- [Hacking a Sony FDR-X3000 Into a Home CCTV](https://setiyaputra.me/blog/hacking-sony-fdr-x3000-cctv/)
+- [Building a Blue Team Home Lab on Proxmox with Wazuh](https://setiyaputra.me/blog/blue-team-home-lab-proxmox-wazuh/)
+- [Using Claude Projects and Duet Without the Desktop App](https://setiyaputra.me/blog/claude-projects-and-duet-without-claude-desktop/)
+- [Testing Claude Opus 5.6 on My Dream House](https://setiyaputra.me/blog/testing-claude-opus-5-6-dream-house/)
+- [Portable Agent Instructions with agent-dotenv](https://setiyaputra.me/blog/agent-dotenv-portable-agent-instructions/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Languages
